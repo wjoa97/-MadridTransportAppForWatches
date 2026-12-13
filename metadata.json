@@ -1,0 +1,6 @@
+{
+  "name": "BusWatch Madrid",
+  "description": "Tiempos de autobús de Madrid en tiempo real optimizados para relojes Wear OS y gestión rápida de paradas favoritas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
